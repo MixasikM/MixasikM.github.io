@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MixasikM | Open-Source Projects</title>
+  <meta name="description" content="Open-source projects by MixasikM: Aruba Instant / AOS Wi-Fi for Home Assistant and Zabbix 7.0 Agent 2 for UGREEN NAS (UGOS Pro).">
+  <link rel="canonical" href="https://mixasikm.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MixasikM | Open-Source Projects">
+  <meta property="og:description" content="Aruba Instant / AOS Wi-Fi for Home Assistant and Zabbix 7.0 Agent 2 for UGREEN NAS (UGOS Pro).">
+  <meta property="og:url" content="https://mixasikm.github.io/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"MixasikM","url":"https://mixasikm.github.io/","sameAs":["https://github.com/MixasikM"]}</script>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --surface-alt: #f0f4f8;
+      --text: #1c2430;
+      --muted: #526072;
+      --border: #d8e1eb;
+      --accent: #03a9f4;
+      --accent-dark: #0277bd;
+      --shadow: 0 4px 18px rgba(18, 30, 48, 0.06);
+      --radius: 12px;
+    }
+    [data-theme="dark"] {
+      --bg: #0f141b;
+      --surface: #171e27;
+      --surface-alt: #1e2733;
+      --text: #e6edf5;
+      --muted: #9eb0c4;
+      --border: #2a3544;
+      --accent: #29b6f6;
+      --accent-dark: #4fc3f7;
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    a { color: var(--accent-dark); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      gap: 12px;
+    }
+    .brand { font-weight: 700; font-size: 1.05rem; color: var(--text); }
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .theme-btn:hover { border-color: var(--accent); }
+    main { padding: 40px 20px 48px; }
+    h1 { font-size: 1.9rem; margin: 0 0 8px; line-height: 1.25; }
+    .lead { color: var(--muted); margin: 0 0 28px; font-size: 1.02rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .tag {
+      align-self: flex-start;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-dark);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .card h2 { font-size: 1.18rem; margin: 0 0 8px; line-height: 1.3; }
+    .card p { margin: 0 0 18px; color: var(--muted); font-size: 0.95rem; flex: 1; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+    .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .btn-primary:hover { background: var(--accent-dark); text-decoration: none; }
+    .btn-secondary { background: var(--surface-alt); color: var(--text); }
+    .btn-secondary:hover { border-color: var(--accent); text-decoration: none; }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 18px 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+      main { padding: 28px 20px 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="https://mixasikm.github.io/">MixasikM</a>
+      <button type="button" class="theme-btn" id="theme-toggle">Dark</button>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Open-Source Projects</h1>
+    <p class="lead">Self-hosted and local network tools maintained by MixasikM.</p>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Home Assistant · Wi-Fi</span>
+        <h2>Aruba Instant / AOS Wi-Fi</h2>
+        <p>Local Home Assistant integration for HPE Aruba Instant standalone APs, clusters, and AOS 10 over HTTPS REST or SSH. Includes Wi-Fi presence detection, AP radio and uplink telemetry, Guest Wi-Fi QR codes, 4 built-in Lovelace cards, and 8 languages.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://mixasikm.github.io/ha-aruba-instant/">Docs &amp; Guides</a>
+          <a class="btn btn-secondary" href="https://github.com/MixasikM/ha-aruba-instant">GitHub</a>
+          <a class="btn btn-secondary" href="https://community.home-assistant.io/t/1036287">HA Forum</a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">Zabbix 7.0 · Docker</span>
+        <h2>Zabbix Agent 2 for UGREEN NAS</h2>
+        <p>Multi-arch (amd64 / arm64) Zabbix 7.0 Agent 2 container and passive/active master templates for UGOS Pro. Monitors OS version, fan speeds, CPU and board temperatures, S.M.A.R.T., RAID/Btrfs health, and UPS status via Container Manager with optional PSK encryption.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/MixasikM/zabbix-ugreen-nas">View on GitHub</a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <span>MixasikM</span>
+      <span><a href="https://github.com/MixasikM">GitHub Profile</a></span>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var saved = null;
+      try { saved = localStorage.getItem("mixasikm_theme"); } catch (e) {}
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      function apply(t) {
+        root.setAttribute("data-theme", t);
+        var btn = document.getElementById("theme-toggle");
+        if (btn) btn.textContent = t === "dark" ? "Light" : "Dark";
+      }
+      apply(saved || (prefersDark ? "dark" : "light"));
+      document.addEventListener("DOMContentLoaded", function () {
+        var btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+        apply(root.getAttribute("data-theme") || "light");
+        btn.addEventListener("click", function () {
+          var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          try { localStorage.setItem("mixasikm_theme", next); } catch (e) {}
+          apply(next);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
